@@ -1,0 +1,9 @@
+header {
+  display: flex;
+}
+
+.hero {
+  height: 80vh;
+  background: url(../assets/images/shoham-avisrur-EIeUnaGvH_E-unsplash.jpg)
+    no-repeat center / cover;
+}
