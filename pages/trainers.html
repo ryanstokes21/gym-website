@@ -3,16 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script src="../js/main.js" defer></script>
   <title>Ours Trainers</title>
 </head>
 <body>
   <header>
-    <div aria-label="logo">Apex</div>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="./trainers.html">Trainers</a>
-      <a href="./membership.html">Pricing</a>
-      <a href="./classes.html">Classes</a>
+    <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-links">
+      ☰
+    </button>
+    <div aria-label="logo" class="logo">APE<span>X</span></div>
+    <nav id="nav-links" class="nav-links">
+      <a href="../index.html" class="link">Home</a>
+      <a href="./trainers.html" class="link">Trainers</a>
+      <a href="./membership.html" class="link">Pricing</a>
+      <a href="./classes.html" class="link">Classes</a>
     </nav>
   </header>
 

@@ -1,9 +1,60 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #edebeb;
+  background-color: #1a1a1a;
+}
+
 header {
+  display: flex;
+  align-items: baseline;
+  position: relative;
+  gap: 8px;
+  background-color: #1a1a1a;
+  padding: 0.5rem 0.5rem;
+}
+
+.logo {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+
+  span {
+    color: #d70202;
+  }
+}
+
+.nav-links {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #1a1a1a;
+  padding: 0.25rem 0.75rem;
+}
+
+.nav-links.active {
   display: flex;
 }
 
+.link {
+  color: #edebeb;
+  cursor: pointer;
+}
+
+.menu-toggle {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  cursor: pointer;
+}
+
 .hero {
-  height: 80vh;
-  background: url(../assets/images/shoham-avisrur-EIeUnaGvH_E-unsplash.jpg)
+  height: 96vh;
+  background: url(../assets/images/ambitious-studio-rick-barrett-1RNQ11ZODJM-unsplash.jpg)
     no-repeat center / cover;
 }
