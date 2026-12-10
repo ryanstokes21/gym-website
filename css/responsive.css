@@ -1,0 +1,15 @@
+@media (min-width: 1024px) {
+  header {
+    justify-content: space-between;
+  }
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+
+    gap: 20px;
+  }
+}
