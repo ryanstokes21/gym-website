@@ -1,7 +1,4 @@
 @media (min-width: 1024px) {
-  header {
-    justify-content: space-between;
-  }
   .menu-toggle {
     display: none;
   }
@@ -9,7 +6,9 @@
   .nav-links {
     display: flex;
     flex-direction: row;
+    position: relative;
+    justify-content: end;
 
-    gap: 20px;
+    gap: 10px;
   }
 }
