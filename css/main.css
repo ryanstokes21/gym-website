@@ -58,4 +58,45 @@ header {
   height: 96vh;
   background: url(../assets/images/ambitious-studio-rick-barrett-1RNQ11ZODJM-unsplash.jpg)
     no-repeat center / cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 3px solid #b4b3b3;
+  border-radius: 20px;
+  height: 90%;
+  width: 80%;
+  padding: 2rem;
+
+  .hero-title {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1;
+
+    span {
+      color: #d70202;
+    }
+  }
+
+  .hero-description {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #b4b3b3;
+  }
+
+  a {
+    align-self: flex-end;
+    color: white;
+    background-color: #d70202;
+    padding: 0.5rem 0.75rem;
+    font-weight: bold;
+    border-radius: 8px;
+  }
 }
